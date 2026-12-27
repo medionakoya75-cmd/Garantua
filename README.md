@@ -1,6 +1,9 @@
-# GARANTUA
+<div align="center">
+  <img src="logo.png" width="160" alt="GARANTUA Logo">
 
-### Xbox Game Compatibility Project for Windows
+  <h1>GARANTUA</h1>
+  <p>Xbox Game Compatibility Project for Windows</p>
+</div>
 
 GARANTUA is an experimental Xbox game port for Windows PCs, with particular attention to AMD Radeon GPUs.
 
